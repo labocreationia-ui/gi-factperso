@@ -1,0 +1,24 @@
+CONDITIONS D'UTILISATION DE GI-FACTPERSO
+
+1. Logiciel gratuit
+GI-FactPerso est un logiciel gratuit, mis à disposition par un particulier, à titre non professionnel et sans contrepartie. Son utilisation est libre et gratuite. GI-FactPerso n'est pas un logiciel de facturation : il sert à classer les factures et tickets des achats du quotidien d'un particulier.
+
+2. Absence de garantie
+GI-FactPerso est fourni « tel quel », sans garantie d'aucune sorte, expresse ou implicite, notamment de bon fonctionnement, d'absence d'erreur, de compatibilité ou d'adéquation à un usage particulier.
+
+3. Limitation de responsabilité
+Dans les limites autorisées par la loi, l'auteur ne pourra être tenu responsable d'aucun dommage, direct ou indirect, lié au téléchargement, à l'installation ou à l'utilisation du logiciel, notamment la perte ou l'altération de données ou de documents.
+
+4. Sauvegardes
+Il appartient à l'utilisateur de sauvegarder régulièrement ses données (menu Sauvegarde, à gauche de la fenêtre) et de conserver les originaux de ses factures importantes.
+
+5. Données personnelles
+GI-FactPerso ne transmet aucune donnée : les informations et les documents restent sur l'ordinateur de l'utilisateur, dans le dossier Documents\GI-FactPerso. L'auteur n'y a pas accès.
+
+6. Redistribution
+La revente du logiciel est interdite. Il ne peut être redistribué que gratuitement, en l'état, sans modification et accompagné des présentes conditions.
+
+7. Acceptation
+En installant ou en utilisant GI-FactPerso, vous acceptez ces conditions.
+
+Site : labocreationia.fr
