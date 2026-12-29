@@ -6,7 +6,7 @@ Application Windows gratuite pour ranger les **factures et tickets de vos achats
 
 ## Télécharger
 
-**[⬇ GI-FactPerso 2.0.2 pour Windows 10 / 11](https://github.com/labocreationia-ui/gi-factperso/releases/latest)** — gratuit, sans droits administrateur.
+**[⬇ GI-FactPerso 2.0.3 pour Windows 10 / 11](https://github.com/labocreationia-ui/gi-factperso/releases/latest)** — gratuit, sans droits administrateur.
 
 ## Fonctions
 
